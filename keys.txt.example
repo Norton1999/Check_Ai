@@ -1,0 +1,9 @@
+# AI API Keys Configuration
+# Copy this file to keys.txt and fill in your keys
+# Lines starting with # are comments
+
+openai=sk-your-openai-key-here
+claude=sk-ant-your-claude-key-here
+gemini=AIza-your-gemini-key-here
+azure_key=your-azure-openai-key-here
+azure_endpoint=https://your-resource.openai.azure.com
